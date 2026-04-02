@@ -1,12 +1,12 @@
 {
-  "name": "<ваш логин на github>/collect",
+  "name": "gugl6369-ops/collect",
   "description": "Module for working with arrays ",
   "type": "library",
   "license": "MIT",
   "authors": [
     {
-      "name": "<ваше имя>",
-      "email": "<ваша почта>"
+      "name": "elfi",
+      "email": "gugl6369@gmail.com"
     }
   ],
   "minimum-stability": "dev",
